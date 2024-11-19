@@ -2,3 +2,5 @@
 ./fonts/
 ./images/
 ./logos/
+config.bat
+node_modules
